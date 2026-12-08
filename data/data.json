@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-05T02:01:57+00:00",
+    "generated_at_utc": "2026-12-08T06:32:47+00:00",
     "description": "Generated from public data sources by scripts/update_data.py.",
     "source_urls": {
       "kc_fed": "https://kcresearch-share.kansascityfed.org/kc-mbnr/KCFed_ModelBased_Rstar_Ustar.csv",
@@ -30,13 +30,13 @@
     "source_status": {
       "success": [
         "Fetched FRED PCEPILFE",
-        "Fetched FRED EFFR",
-        "Fetched FRED DGS1",
         "Fetched FRED PCEPI",
+        "Fetched FRED EFFR",
         "Fetched FRED CPIAUCSL",
-        "Fetched FRED MICH",
         "Fetched FRED CPILFESL",
+        "Fetched FRED DGS1",
         "Fetched FRED EXPINF1YR",
+        "Fetched FRED MICH",
         "Fetched FRED FEDTARMDLR",
         "Fetched NY Fed SCE median one-year expected inflation",
         "Fetched SPF one-year CPI inflation forecast",
@@ -23060,7 +23060,7 @@
         "headline_cpi_ma": null,
         "cleveland_1y": 3.042058,
         "michigan_1y": null,
-        "nyfed_sce_1y": null,
+        "nyfed_sce_1y": 3.489587,
         "spf_1y": null
       },
       "rstar": {
