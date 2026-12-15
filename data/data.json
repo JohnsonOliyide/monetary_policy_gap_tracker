@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-12T10:17:11+00:00",
+    "generated_at_utc": "2026-12-15T14:48:03+00:00",
     "description": "Generated from public data sources by scripts/update_data.py.",
     "source_urls": {
       "kc_fed": "https://kcresearch-share.kansascityfed.org/kc-mbnr/KCFed_ModelBased_Rstar_Ustar.csv",
@@ -35,8 +35,8 @@
         "Fetched FRED DGS1",
         "Fetched FRED CPIAUCSL",
         "Fetched FRED CPILFESL",
-        "Fetched FRED MICH",
         "Fetched FRED EXPINF1YR",
+        "Fetched FRED MICH",
         "Fetched FRED FEDTARMDLR",
         "Fetched NY Fed SCE median one-year expected inflation",
         "Fetched SPF one-year CPI inflation forecast",
