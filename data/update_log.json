@@ -1,8 +1,8 @@
 {
   "success": [
     "Fetched FRED PCEPILFE",
-    "Fetched FRED PCEPI",
     "Fetched FRED EFFR",
+    "Fetched FRED PCEPI",
     "Fetched FRED DGS1",
     "Fetched FRED CPIAUCSL",
     "Fetched FRED CPILFESL",
