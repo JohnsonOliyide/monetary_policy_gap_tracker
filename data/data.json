@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-30T00:56:52+00:00",
+    "generated_at_utc": "2026-12-31T00:38:00+00:00",
     "description": "Generated from public data sources by scripts/update_data.py.",
     "source_urls": {
       "kc_fed": "https://kcresearch-share.kansascityfed.org/kc-mbnr/KCFed_ModelBased_Rstar_Ustar.csv",
@@ -29,14 +29,14 @@
     ],
     "source_status": {
       "success": [
-        "Fetched FRED PCEPILFE",
-        "Fetched FRED CPIAUCSL",
         "Fetched FRED DGS1",
         "Fetched FRED EFFR",
+        "Fetched FRED PCEPILFE",
         "Fetched FRED PCEPI",
         "Fetched FRED CPILFESL",
         "Fetched FRED MICH",
         "Fetched FRED EXPINF1YR",
+        "Fetched FRED CPIAUCSL",
         "Fetched FRED FEDTARMDLR",
         "Fetched NY Fed SCE median one-year expected inflation",
         "Fetched SPF one-year CPI inflation forecast",
@@ -23068,6 +23068,30 @@
         "dkw": 1.236163,
         "tips_10y10y": 3.58069
       }
+    },
+    {
+      "date": "2026-12-31",
+      "period": "Dec 2026",
+      "quarter": "2026 Q4",
+      "policy": {
+        "effr": 4.0525,
+        "treasury_1y": 4.7155
+      },
+      "inflation": {
+        "core_pce_ma": 3.356126,
+        "headline_pce_ma": 3.681633,
+        "core_cpi_ma": 2.884797,
+        "headline_cpi_ma": 3.664535,
+        "cleveland_1y": 3.314642,
+        "michigan_1y": null,
+        "nyfed_sce_1y": null,
+        "spf_1y": null
+      },
+      "rstar": {
+        "kc_fed": null,
+        "dkw": null,
+        "tips_10y10y": 3.6039
+      }
     }
   ],
   "quarters": [
@@ -31051,15 +31075,15 @@
       "period": "2026 Q4",
       "quarter": "2026 Q4",
       "policy": {
-        "effr": null,
-        "treasury_1y": null
+        "effr": 3.937667,
+        "treasury_1y": 4.5665
       },
       "inflation": {
-        "core_pce_ma": null,
-        "headline_pce_ma": null,
+        "core_pce_ma": 3.032134,
+        "headline_pce_ma": 3.454376,
         "core_cpi_ma": null,
         "headline_cpi_ma": null,
-        "cleveland_1y": null,
+        "cleveland_1y": 3.112945,
         "michigan_1y": null,
         "nyfed_sce_1y": null,
         "spf_1y": 2.4361
