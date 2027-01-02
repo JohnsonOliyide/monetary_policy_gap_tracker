@@ -1,11 +1,11 @@
 {
   "success": [
-    "Fetched FRED PCEPI",
-    "Fetched FRED EFFR",
     "Fetched FRED PCEPILFE",
-    "Fetched FRED CPILFESL",
     "Fetched FRED DGS1",
+    "Fetched FRED PCEPI",
     "Fetched FRED CPIAUCSL",
+    "Fetched FRED EFFR",
+    "Fetched FRED CPILFESL",
     "Fetched FRED EXPINF1YR",
     "Fetched FRED MICH",
     "Fetched FRED FEDTARMDLR",

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2027-01-01T00:54:38+00:00",
+    "generated_at_utc": "2027-01-02T00:55:25+00:00",
     "description": "Generated from public data sources by scripts/update_data.py.",
     "source_urls": {
       "kc_fed": "https://kcresearch-share.kansascityfed.org/kc-mbnr/KCFed_ModelBased_Rstar_Ustar.csv",
@@ -29,12 +29,12 @@
     ],
     "source_status": {
       "success": [
-        "Fetched FRED PCEPI",
-        "Fetched FRED EFFR",
         "Fetched FRED PCEPILFE",
-        "Fetched FRED CPILFESL",
         "Fetched FRED DGS1",
+        "Fetched FRED PCEPI",
         "Fetched FRED CPIAUCSL",
+        "Fetched FRED EFFR",
+        "Fetched FRED CPILFESL",
         "Fetched FRED EXPINF1YR",
         "Fetched FRED MICH",
         "Fetched FRED FEDTARMDLR",
